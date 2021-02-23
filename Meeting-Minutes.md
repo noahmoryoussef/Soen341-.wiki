@@ -27,6 +27,7 @@
 * Theodore Ku
 * Adam Vlna
 * Noah Moryoussef
+### Agenda
 1. Decided as a group that will be using Firebase and React 
 2. Discussed which core features we will be implementing for sprint 2 ( Commenting and Posting pictures)
 ## Meeting #4 February 22nd, 2021 - 8:00pm
@@ -35,6 +36,7 @@
 * Theodore Ku
 * Adam Vlna
 * Noah Moryoussef
+### Agenda
 1. Went through the work that was completed ( This includes 2 core features)
 2. Divided the remaining task between group members that are remaining for sprint 2
 3. Worked on some task as a group
