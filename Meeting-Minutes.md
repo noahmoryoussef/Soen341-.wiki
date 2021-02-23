@@ -21,3 +21,22 @@
 2. Worked as a team to complete the required components of the Sprint 1 milestone
 3. Brainstormed additional features to present to client at next meeting
 4. Decided which issues will be worked on under the Sprint 2 milestone
+## Meeting #3 February 20th, 2021 - 8:00 pm
+###Attendance
+* Serge Nassour
+* Theodore Ku
+* Adam Vlna
+* Noah Moryoussef
+1. Decided as a group that will be using Firebase and React 
+2. Discussed which core features we will be implementing for sprint 2 ( Commenting and Posting pictures)
+## Meeting #4 February 22nd, 2021 - 8:00pm
+##Attendance
+* Serge Nassour
+* Theodore Ku
+* Adam Vlna
+* Noah Moryoussef
+1. Went through the work that was completed ( This includes 2 core features)
+2. Divided the remaining task between group members that are remaining for sprint 2
+3. Worked on some task as a group
+
+
