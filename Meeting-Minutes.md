@@ -21,7 +21,7 @@
 2. Worked as a team to complete the required components of the Sprint 1 milestone
 3. Brainstormed additional features to present to client at next meeting
 4. Decided which issues will be worked on under the Sprint 2 milestone
-## Sprint 2 Meeting Minutes
+# Sprint 2 Meeting Minutes
 ## Meeting #3 February 20th, 2021 - 8:00 pm
 ###Attendance
 * Serge Nassour
