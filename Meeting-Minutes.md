@@ -23,7 +23,7 @@
 4. Decided which issues will be worked on under the Sprint 2 milestone
 # Sprint 2 Meeting Minutes
 ## Meeting #3 February 20th, 2021 - 8:00 pm
-###Attendance
+### Attendance
 * Serge Nassour
 * Theodore Ku
 * Adam Vlna
@@ -32,7 +32,7 @@
 1. Decided as a group that will be using Firebase and React 
 2. Discussed which core features we will be implementing for sprint 2 ( Commenting and Posting pictures)
 ## Meeting #4 February 22nd, 2021 - 8:00pm
-##Attendance
+### Attendance
 * Serge Nassour
 * Theodore Ku
 * Adam Vlna
