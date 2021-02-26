@@ -21,6 +21,7 @@
 2. Worked as a team to complete the required components of the Sprint 1 milestone
 3. Brainstormed additional features to present to client at next meeting
 4. Decided which issues will be worked on under the Sprint 2 milestone
+## Sprint 2 Meeting Minutes
 ## Meeting #3 February 20th, 2021 - 8:00 pm
 ###Attendance
 * Serge Nassour
@@ -40,5 +41,18 @@
 1. Went through the work that was completed ( This includes 2 core features)
 2. Divided the remaining task between group members that are remaining for sprint 2
 3. Worked on some task as a group
+## Meeting #5 February 25th, 2021 - 8:00PM
+### Attendance 
+* Serge Nassour
+* Theodore Ku
+* Adam Vlna
+* Noah Moryoussef
+### Agenda
+1. Everyone reviewed & approved the pull request allowing us to merge them
+2. Issue were created for sprint 2 and sprint 3
+3. Completed several commits for sprint 3 issues
+4. Overall review of sprint 2 as a group
+
+
 
 
