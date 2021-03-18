@@ -52,6 +52,37 @@
 2. Issue were created for sprint 2 and sprint 3
 3. Completed several commits for sprint 3 issues
 4. Overall review of sprint 2 as a group
+## Meeting #6 March 14th, 2021 - 8:00PM
+### Attendance 
+* Serge Nassour
+* Theodore Ku
+* Adam Vlna
+* Noah Moryoussef
+### Agenda
+1. Task for sprint 4 were split up between each member of the group
+2. Discussed completing the 3 core features
+3. Created a milestone/user stories for sprint 4
+4. Individual work to be completed and discussed next meeting 
+## Meeting #5 March 18th, 2021 - 4:00PM
+### Attendance 
+* Serge Nassour
+* Theodore Ku
+* Adam Vlna
+* Noah Moryoussef
+### Agenda
+1. Everyone reviewed & approved the individual work that was completed for sprint 4
+2. Made sure that everything was complete properly in terms of the grading scheme for sprint 4
+3. Overall review of sprint 4 as a group
+4. Discussed sprint 5 approach
+
+
+
+
+
+
+
+
+
 
 
 
